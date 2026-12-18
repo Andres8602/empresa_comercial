@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>La empresa comercial: organizador gráfico</title>
+<meta name="claude:search" content="Mapa conceptual interactivo sobre la empresa comercial: concepto, clasificación, ciclo comercial, cuentas, inventarios, documentos, tributación en Ecuador, auditoría, indicadores y asientos de ejemplo. Se toca cada rama del mapa para ver su detalle.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4f1ea;--sf:#fffdf8;--tx:#1c2333;--mu:#667085;--bd:#e3ddd0;--ac:#b8863b;--hero:#16213a;--herotx:#f4f1ea;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1424;--sf:#161e33;--tx:#e9ecf5;--mu:#97a1b8;--bd:#27314d;--hero:#0a0f1d}}
+:root[data-theme="dark"]{--bg:#0e1424;--sf:#161e33;--tx:#e9ecf5;--mu:#97a1b8;--bd:#27314d;--hero:#0a0f1d}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+header{background:var(--hero);color:var(--herotx);text-align:center;padding:42px 20px 30px}
+header small{letter-spacing:.22em;text-transform:uppercase;color:var(--ac);font-size:.75rem}
+header h1{font-size:clamp(1.9rem,5vw,3rem);margin:8px 0;letter-spacing:-.01em}
+header p{max-width:640px;margin:0 auto;opacity:.8}
+.w{max-width:1040px;margin:0 auto;padding:0 16px 56px}
+.map{margin-top:-8px;background:var(--sf);border:1px solid var(--bd);border-radius:20px;padding:12px;box-shadow:0 12px 40px rgba(0,0,0,.12)}
+.hint{text-align:center;color:var(--mu);font-size:.85rem;margin:10px 0 2px}
+svg{width:100%;height:auto;display:block}
+.nd{cursor:pointer}.nd rect{fill:var(--sf);stroke:var(--k);stroke-width:2;transition:.2s}
+.nd:hover rect,.nd.on rect{fill:var(--k)}.nd:hover text,.nd.on text{fill:#fff}
+.nd text{fill:var(--tx);font:600 14px system-ui,sans-serif;pointer-events:none}
+.nd .num{font:700 12px Georgia,serif;fill:var(--k)}
+.ln{stroke:var(--bd);stroke-width:2}
+.core{fill:var(--hero)}.coretx{fill:#f4f1ea;font:600 22px Georgia,serif}.coresub{fill:#b8863b;font:12px system-ui;letter-spacing:.15em}
+.mob{display:none;grid-template-columns:1fr 1fr;gap:8px;padding:6px}
+.mob button{text-align:left;border:1px solid var(--bd);border-left:5px solid var(--k);background:var(--sf);color:var(--tx);border-radius:10px;padding:10px;font:600 .9rem system-ui;cursor:pointer}
+.mob button.on{background:var(--k);color:#fff}
+@media(max-width:720px){svg{display:none}.mob{display:grid}}
+#panel{margin-top:22px;background:var(--sf);border:1px solid var(--bd);border-top:6px solid var(--k);border-radius:18px;padding:24px;min-height:200px}
+#panel .tt{display:flex;gap:14px;align-items:center;margin-bottom:10px}
+#panel .bn{font:700 1.8rem Georgia,serif;color:var(--k)}
+#panel h2{margin:0;font-size:1.6rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+h3{font-size:1rem;margin:14px 0 4px;color:var(--k)}
+ul{margin:4px 0;padding-left:18px}li{margin:3px 0}
+.mu{color:var(--mu);font-size:.9rem}
+.sc{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.9rem;min-width:420px}
+th,td{border-bottom:1px solid var(--bd);padding:8px;text-align:left;vertical-align:top}
+th{color:var(--k);font-size:.8rem;text-transform:uppercase;letter-spacing:.06em}
+.tag{display:inline-block;background:color-mix(in srgb,var(--k) 14%,transparent);color:var(--k);padding:3px 10px;border-radius:99px;margin:3px 4px 3px 0;font-weight:600;font-size:.85rem}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
+.flow span{background:var(--k);color:#fff;padding:8px 14px;border-radius:99px;font-weight:600;font-size:.88rem}
+.flow i{color:var(--mu);font-style:normal}
+.ill{width:120px;height:auto;margin-left:auto;flex:none}.ill *{stroke:var(--k);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;fill:color-mix(in srgb,var(--k) 13%,transparent)}.ill .n{fill:none}
+#panel .tt{flex-wrap:nowrap}
+.ex{margin-top:20px;padding-top:4px;border-top:1px dashed var(--bd)}.ex:before{content:"Más información";display:block;margin-top:12px;font:600 .75rem system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--ac)}
+@media(max-width:520px){.ill{width:80px}#panel h2{font-size:1.25rem}}
+.pn{display:flex;justify-content:space-between;margin-top:22px;gap:10px}
+.pn button{border:1px solid var(--bd);background:transparent;color:var(--tx);padding:9px 16px;border-radius:99px;cursor:pointer;font:600 .9rem system-ui}
+.pn button:hover{border-color:var(--k);color:var(--k)}
+
+/* Recursos visuales añadidos */
+.visuals{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:18px 0}
+.visual-card{border:1px solid var(--bd);border-radius:14px;background:var(--sf);padding:12px;text-align:center}
+.visual-card svg{display:block;width:100%;max-width:210px;height:118px;margin:0 auto 8px}
+.visual-card svg *{stroke:var(--k);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.visual-card svg .fill{fill:color-mix(in srgb,var(--k) 16%,transparent)}
+.visual-card p{font-size:.86rem;color:var(--mu);margin:4px 0}
+
+</style>
+</head>
+<body>
+<header><small>Contabilidad · Investigación y auditoría</small><h1>La empresa comercial</h1><p>Qué es, cómo se clasifica, cómo opera, cómo se registra, cómo tributa y cómo se controla.</p></header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="wob"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter></svg>
+<div class="w">
+<div class="map"><svg id="svg" viewBox="0 0 960 580" role="img" aria-label="Mapa conceptual de la empresa comercial"></svg><div class="mob" id="mob"></div><p class="hint">Toca una rama del mapa para ver su contenido</p></div>
+<div id="panel"></div>
+</div>
+
+<div style="margin:26px 0 0;padding:16px;border-top:1px solid var(--bd);color:var(--mu);font-size:.86rem">
+<b>Fuentes para ampliar la información tributaria:</b>
+<ul>
+<li><a href="https://www.sri.gob.ec/" target="_blank" rel="noopener">Servicio de Rentas Internas (SRI)</a>: RUC, comprobantes, declaraciones y servicios en línea.</li>
+<li><a href="https://www.sri.gob.ec/web/intersri/rimpe" target="_blank" rel="noopener">Información oficial del régimen RIMPE</a>: categorías y obligaciones de negocios populares y emprendedores.</li>
+<li><a href="https://www.sri.gob.ec/ruc-personas-naturales" target="_blank" rel="noopener">RUC para personas naturales</a>: información sobre inscripción y regímenes.</li>
+</ul>
+<p>Nota: las obligaciones dependen de la actividad económica, el tipo de contribuyente y el régimen asignado. Verifica siempre la normativa y los plazos vigentes en el SRI.</p>
+</div>
+
+<script>
+var D=[
+{t:"Concepto",k:"#2563eb",h:`<div class="cols"><div><p><b>Empresa comercial:</b> unidad económica que compra bienes terminados y los vende sin transformarlos sustancialmente, con ánimo de lucro. Es el intermediario entre productor y consumidor.</p><h3>Características</h3><ul><li>Su actividad principal es comprar y vender mercaderías.</li><li>Su utilidad es el margen: precio de venta menos costo de compra.</li><li>Mantiene inventario para la venta.</li><li>No fabrica; a lo sumo empaca, fracciona o distribuye.</li></ul></div><div><h3>Funciones</h3><ul><li>Acercar el producto al consumidor en lugar, tiempo y cantidad.</li><li>Almacenar y transportar.</li><li>Dar crédito y servicio posventa.</li><li>Generar empleo y dinamizar la economía.</li></ul><h3>Frente a otras empresas</h3><ul><li><b>Industrial:</b> transforma materia prima.</li><li><b>De servicios:</b> vende intangibles.</li><li><b>Comercial:</b> compra y revende bienes.</li></ul></div></div>`},
+{t:"Clasificación",k:"#059669",h:`<div class="sc"><table><tr><th>Criterio</th><th>Tipos</th></tr><tr><td>Volumen de venta</td><td><b>Mayoristas</b> (grandes cantidades a comerciantes), <b>minoristas</b> (al consumidor final), <b>comisionistas</b> (venden por cuenta ajena a cambio de comisión).</td></tr><tr><td>Tamaño</td><td>Micro, pequeña, mediana y grande, según ventas anuales y personal.</td></tr><tr><td>Capital</td><td>Privadas, públicas y mixtas.</td></tr><tr><td>Forma jurídica</td><td>Persona natural, compañía limitada, sociedad anónima, economía popular y solidaria.</td></tr><tr><td>Canal</td><td>Tienda física, en línea o mixto.</td></tr><tr><td>Alcance</td><td>Local, nacional, importadora o exportadora.</td></tr></table></div><p class="mu">Ejemplos: supermercados, ferreterías, farmacias, tiendas de ropa, distribuidoras.</p>`},
+{t:"Ciclo comercial",k:"#d97706",h:`<div class="flow"><span>Pedido</span><i>→</i><span>Compra</span><i>→</i><span>Recepción</span><i>→</i><span>Almacenamiento</span><i>→</i><span>Venta</span><i>→</i><span>Cobro</span><i>→</i><span>Reposición</span></div><div class="cols"><div><h3>Compra</h3><ul><li>Cotización, orden de compra y factura del proveedor.</li><li>Contado o crédito, descuentos y fletes.</li></ul></div><div><h3>Almacenamiento</h3><ul><li>Control de entradas y salidas con kárdex.</li><li>Custodia, rotación y toma física.</li></ul></div><div><h3>Venta y cobro</h3><ul><li>Factura y guía de remisión si hay traslado.</li><li>Cobro en efectivo, tarjeta, transferencia o crédito.</li></ul></div></div>`},
+{t:"Cuentas contables",k:"#7c3aed",h:`<div class="sc"><table><tr><th>Cuenta</th><th>Grupo</th><th>Registra</th></tr><tr><td>Inventario de mercaderías</td><td>Activo</td><td>Bienes disponibles para la venta</td></tr><tr><td>Compras</td><td>Costo</td><td>Adquisiciones (sistema periódico)</td></tr><tr><td>Devoluciones y descuentos en compras</td><td>Resta del costo</td><td>Devueltos al proveedor y rebajas obtenidas</td></tr><tr><td>Ventas</td><td>Ingreso</td><td>Venta de mercaderías</td></tr><tr><td>Devoluciones y descuentos en ventas</td><td>Resta del ingreso</td><td>Devueltos por clientes y rebajas dadas</td></tr><tr><td>Costo de ventas</td><td>Costo</td><td>Costo de lo vendido</td></tr><tr><td>IVA en compras / en ventas</td><td>Activo / Pasivo</td><td>Crédito tributario y IVA por pagar</td></tr><tr><td>Cuentas por cobrar / por pagar</td><td>Activo / Pasivo</td><td>Ventas y compras a crédito</td></tr></table></div><h3>Fórmulas clave</h3><span class="tag">Compras netas = Compras + gastos − devoluciones − descuentos</span><span class="tag">Costo de ventas = Inv. inicial + Compras netas − Inv. final</span><span class="tag">Utilidad bruta = Ventas netas − Costo de ventas</span>`},
+{t:"Inventarios",k:"#0891b2",h:`<div class="cols"><div><h3>Sistema periódico</h3><ul><li>Las compras van a la cuenta Compras.</li><li>El costo de ventas se calcula al cierre con inventario físico.</li><li>Más simple, menos control.</li></ul></div><div><h3>Sistema permanente</h3><ul><li>Cada compra y venta actualiza el inventario al instante.</li><li>Cada venta registra su costo de ventas.</li><li>Más control; requiere kárdex.</li></ul></div><div><h3>Métodos de valoración</h3><ul><li><b>PEPS:</b> sale primero lo que entró primero.</li><li><b>Promedio ponderado:</b> costo medio de las existencias.</li><li><b>Identificación específica:</b> bienes únicos.</li><li>El UEPS no se permite bajo NIIF.</li></ul></div></div><p class="mu">NIC 2: el inventario se mide al menor entre el costo y el valor neto realizable.</p>`},
+{t:"Documentos",k:"#be185d",h:`<div class="sc"><table><tr><th>Documento</th><th>Sirve para</th></tr><tr><td>Factura</td><td>Sustenta compra o venta con IVA y da crédito tributario.</td></tr><tr><td>Nota de venta (RIMPE negocio popular)</td><td>Comprobante simplificado sin desglose de IVA.</td></tr><tr><td>Nota de crédito</td><td>Corrige a favor del cliente: devoluciones, descuentos, anulaciones.</td></tr><tr><td>Nota de débito</td><td>Aumenta el valor facturado: intereses y gastos.</td></tr><tr><td>Guía de remisión</td><td>Sustenta el traslado de mercadería.</td></tr><tr><td>Comprobante de retención</td><td>Respalda retenciones de renta e IVA.</td></tr><tr><td>Liquidación de compra</td><td>Compras a quien no emite factura.</td></tr><tr><td>Orden de compra y kárdex</td><td>Controles internos de compra e inventario.</td></tr></table></div><p class="mu">En Ecuador la mayoría se emite de forma electrónica y se autoriza en el SRI.</p>`},
+{t:"Tributación",k:"#dc2626",h:`<div class="cols"><div><ul><li><b>RUC:</b> registro de 13 dígitos en el SRI, obligatorio para operar.</li><li><b>IVA:</b> se cobra en la venta y se descuenta el pagado en compras (crédito tributario).</li><li><b>Impuesto a la renta:</b> sobre la utilidad gravable, anual.</li><li><b>Retenciones en la fuente:</b> de renta y de IVA según el tipo de compra y de contribuyente.</li></ul></div><div><ul><li><b>Declaraciones:</b> IVA mensual o semestral, retenciones mensuales, renta anual y anexos (ATS).</li><li><b>Regímenes:</b> general, RIMPE emprendedor y negocio popular.</li><li><b>Contabilidad:</b> obligatoria según ingresos, capital o costos; NIIF o NIIF para PYMES.</li><li><b>Control:</b> Superintendencia de Compañías para sociedades.</li></ul></div></div><p class="mu">Las tarifas y umbrales cambian: confirma siempre en sri.gob.ec.</p>
+<p>Para conocer las funciones del SRI y sus diferencias frente al Municipio, IESS y Superintendencia de Compañías, selecciona la nueva rama <b>“SRI y otras instituciones”</b> del mapa conceptual.</p>
+<h3>Diferencia entre los regímenes tributarios</h3>
+<ul>
+<li><b>Régimen General:</b> aplica las obligaciones ordinarias que correspondan al contribuyente, como emitir comprobantes y presentar declaraciones de IVA y renta según su actividad.</li>
+<li><b>RIMPE – Negocio Popular:</b> categoría para personas naturales que cumplen los requisitos y tienen ingresos brutos anuales de hasta USD 20.000; tiene obligaciones simplificadas.</li>
+<li><b>RIMPE – Emprendedor:</b> para contribuyentes que cumplen los requisitos del régimen y tienen ingresos brutos anuales superiores a USD 20.000 y hasta USD 300.000.</li>
+</ul>
+<p class="mu"><b>Importante:</b> no toda empresa comercial puede acogerse al RIMPE. Existen actividades excluidas y el SRI puede recategorizar o excluir contribuyentes conforme a la normativa. Se debe revisar el régimen que aparece en el RUC y la información oficial vigente.</p>
+<h3>Ejemplo sencillo</h3>
+<p>Una tienda compra productos a un distribuidor y luego los vende al público. La tienda conserva la factura de compra, emite el comprobante de venta que corresponda, registra el inventario y declara los impuestos aplicables. El SRI utiliza esa información para verificar el cumplimiento tributario.</p>`},
+
+{t:"Auditoría",k:"#4d7c0f",h:`<div class="cols"><div><h3>Riesgos típicos</h3><ul><li>Inventario inexistente, sobrevalorado u obsoleto.</li><li>Ventas ficticias o fuera de período.</li><li>Compras sin sustento o duplicadas.</li><li>Robo o merma no registrada.</li><li>Cuentas por cobrar incobrables.</li></ul></div><div><h3>Controles internos</h3><ul><li>Separación de funciones: quien compra no recibe ni paga.</li><li>Documentos prenumerados y respaldo de cada operación.</li><li>Conciliaciones bancarias y de cuentas por cobrar y pagar.</li><li>Kárdex y toma física periódica.</li><li>Autorización de descuentos y devoluciones.</li></ul></div><div><h3>Pruebas de auditoría</h3><ul><li>Observar la toma física del inventario.</li><li>Confirmar saldos con clientes y proveedores.</li><li>Revisar el corte de compras y ventas.</li><li>Cruzar facturas, asientos y declaraciones.</li><li>Verificar la valoración.</li></ul></div></div><h3>Afirmaciones a probar</h3><span class="tag">Existencia</span><span class="tag">Integridad</span><span class="tag">Valoración</span><span class="tag">Derechos</span><span class="tag">Presentación</span>`},
+{t:"Indicadores",k:"#2563eb",h:`<div class="sc"><table><tr><th>Indicador</th><th>Fórmula</th><th>Mide</th></tr><tr><td>Margen bruto</td><td>Utilidad bruta ÷ Ventas</td><td>Rentabilidad de la venta</td></tr><tr><td>Rotación de inventario</td><td>Costo de ventas ÷ Inventario promedio</td><td>Veces que se renueva el stock</td></tr><tr><td>Días de inventario</td><td>365 ÷ Rotación</td><td>Tiempo que tarda en venderse</td></tr><tr><td>Razón corriente</td><td>Activo corriente ÷ Pasivo corriente</td><td>Liquidez</td></tr><tr><td>Prueba ácida</td><td>(Activo corriente − Inventario) ÷ Pasivo corriente</td><td>Liquidez sin inventario</td></tr><tr><td>Margen neto</td><td>Utilidad neta ÷ Ventas</td><td>Rentabilidad final</td></tr></table></div>`},
+{t:"Ejemplo práctico",k:"#059669",h:`<p class="mu">Sistema permanente, IVA 15 %.</p><div class="cols"><div><h3>Compra al contado: 1.000 + IVA</h3><div class="sc"><table><tr><th>Cuenta</th><th>Debe</th><th>Haber</th></tr><tr><td>Inventario de mercaderías</td><td>1.000</td><td></td></tr><tr><td>IVA en compras</td><td>150</td><td></td></tr><tr><td>Bancos / Caja</td><td></td><td>1.150</td></tr></table></div></div><div><h3>Venta al contado: 1.600 + IVA</h3><div class="sc"><table><tr><th>Cuenta</th><th>Debe</th><th>Haber</th></tr><tr><td>Bancos / Caja</td><td>1.840</td><td></td></tr><tr><td>Ventas</td><td></td><td>1.600</td></tr><tr><td>IVA en ventas</td><td></td><td>240</td></tr></table></div></div><div><h3>Costo de la venta</h3><div class="sc"><table><tr><th>Cuenta</th><th>Debe</th><th>Haber</th></tr><tr><td>Costo de ventas</td><td>1.000</td><td></td></tr><tr><td>Inventario de mercaderías</td><td></td><td>1.000</td></tr></table></div></div></div><p>Utilidad bruta: 1.600 − 1.000 = <b>600</b>. IVA por pagar: 240 − 150 = <b>90</b>.</p>`},
+{t:"SRI y otras instituciones",k:"#b45309",h:`<div class="cols"><div><h3>¿Qué es y qué hace el SRI?</h3><p>El <b>Servicio de Rentas Internas (SRI)</b> es la entidad pública que administra los impuestos nacionales internos del Ecuador.</p><ul><li>Administra el RUC y registra las actividades económicas.</li><li>Gestiona la autorización y validación de comprobantes electrónicos.</li><li>Recibe declaraciones y pagos de impuestos como IVA e Impuesto a la Renta.</li><li>Controla el cumplimiento tributario mediante revisiones y cruces de información.</li><li>Orienta a los contribuyentes mediante servicios y consultas en línea.</li></ul></div><div><h3>Relación con la empresa comercial</h3><p>La empresa se inscribe en el RUC, conserva facturas de compras, emite comprobantes por sus ventas, registra sus operaciones y presenta las declaraciones que le correspondan.</p><p>El SRI verifica que la información de compras, ventas, IVA, retenciones y declaraciones sea coherente.</p></div></div>
+<h3>Diferencias entre instituciones</h3><div class="sc"><table><tr><th>Institución</th><th>Función principal</th><th>Relación con el negocio</th></tr><tr><td><b>SRI</b></td><td>Administrar y controlar impuestos nacionales.</td><td>RUC, comprobantes, declaraciones y pagos tributarios.</td></tr><tr><td><b>Superintendencia de Compañías</b></td><td>Vigilar y controlar las compañías bajo su ámbito.</td><td>Trámites societarios e información de compañías.</td></tr><tr><td><b>Municipio</b></td><td>Regular asuntos y tributos locales.</td><td>Permisos y obligaciones municipales según cantón y actividad.</td></tr><tr><td><b>IESS</b></td><td>Administrar la seguridad social.</td><td>Afiliación y aportes cuando hay trabajadores.</td></tr></table></div>
+<div class="visuals"><div class="visual-card"><svg viewBox="0 0 180 110" role="img" aria-label="Empresa comercial"><path class="fill" d="M25 42h130v58H25z"/><path d="M18 42l12-25h120l12 25M25 42q16 17 32 0q16 17 32 0q16 17 32 0q16 17 32 0M25 42v58h130V42M72 100V65h36v35"/></svg><b>Empresa</b><p>Realiza compras y ventas.</p></div><div class="visual-card"><svg viewBox="0 0 180 110" role="img" aria-label="Registro del SRI"><path class="fill" d="M43 12h75l20 20v75H43z"/><path d="M43 12h75l20 20v75H43zM118 12v20h20M58 49h64M58 63h64M58 77h42"/><circle cx="119" cy="84" r="16"/><path d="M111 84l6 6 11-13"/></svg><b>SRI</b><p>Administra y controla impuestos.</p></div><div class="visual-card"><svg viewBox="0 0 180 110" role="img" aria-label="Factura"><path class="fill" d="M48 10h84v90H48z"/><path d="M48 10h84v90H48zM62 30h56M62 44h56M62 58h34M62 75h56M105 68l8 8 15-18"/></svg><b>Factura</b><p>Respalda una operación comercial.</p></div></div>
+<p class="mu">Tener RUC no significa contar automáticamente con todos los permisos municipales o sectoriales necesarios para operar.</p>`},
+];
+var ILL=[
+'<rect x="22" y="38" width="76" height="42"/><path class="n" d="M14 38L22 16H98L106 38Z"/><path class="n" d="M14 38q8 10 16 0q8 10 16 0q8 10 16 0q8 10 16 0q8 10 16 0"/><rect x="50" y="54" width="20" height="26"/><rect x="28" y="48" width="16" height="14"/><rect x="76" y="48" width="16" height="14"/>',
+'<rect x="8" y="58" width="24" height="24"/><rect x="40" y="42" width="32" height="40"/><rect x="80" y="20" width="34" height="62"/><path class="n" d="M4 82H116M14 68h12M48 54h8M48 66h8M88 34h8M88 46h8M88 58h8"/>',
+'<circle class="n" cx="60" cy="45" r="28"/><path class="n" d="M60 17l8-2M60 17l6 7M60 73l-8 2M60 73l-6-7"/><rect x="48" y="35" width="24" height="20"/><path class="n" d="M48 45h24M60 35v20"/>',
+'<rect x="26" y="10" width="64" height="72"/><path class="n" d="M38 10v72M46 28h34M46 40h34M46 52h34M46 64h24"/><circle cx="98" cy="66" r="12"/><path class="n" d="M98 60v12M94 63h8"/>',
+'<path class="n" d="M12 30H108M12 58H108M12 84H108"/><rect x="18" y="12" width="22" height="18"/><rect x="46" y="16" width="16" height="14"/><rect x="70" y="8" width="26" height="22"/><rect x="20" y="40" width="26" height="18"/><rect x="54" y="44" width="20" height="14"/><rect x="82" y="38" width="20" height="20"/><rect x="24" y="68" width="30" height="16"/><rect x="62" y="64" width="22" height="20"/>',
+'<path d="M30 8H78L92 22V82H30Z"/><path class="n" d="M78 8V22H92M38 36h42M38 46h42M38 56h28"/><circle cx="76" cy="68" r="10"/><path class="n" d="M71 68l4 4l7-8"/>',
+'<path d="M12 36L60 10L108 36Z"/><path class="n" d="M12 82H108"/><rect x="22" y="40" width="10" height="38"/><rect x="45" y="40" width="10" height="38"/><rect x="65" y="40" width="10" height="38"/><rect x="88" y="40" width="10" height="38"/><circle cx="60" cy="26" r="5"/>',
+'<rect x="14" y="14" width="52" height="64"/><path class="n" d="M22 30h36M22 42h36M22 54h22"/><circle cx="76" cy="56" r="18"/><path class="n" d="M89 69L106 86M68 56l6 6l10-12"/>',
+'<path class="n" d="M16 12V80H108"/><rect x="26" y="56" width="14" height="24"/><rect x="48" y="44" width="14" height="36"/><rect x="70" y="32" width="14" height="48"/><path class="n" d="M26 40L52 26L74 18L98 8M88 8h10v10"/>',
+'<rect x="32" y="8" width="56" height="76" rx="6"/><rect x="40" y="16" width="40" height="14"/><circle cx="46" cy="44" r="4"/><circle cx="60" cy="44" r="4"/><circle cx="74" cy="44" r="4"/><circle cx="46" cy="58" r="4"/><circle cx="60" cy="58" r="4"/><circle cx="74" cy="58" r="4"/><circle cx="46" cy="72" r="4"/><circle cx="60" cy="72" r="4"/><circle cx="74" cy="72" r="4"/>','<path d="M32 10h56l18 18v54H32z"/><path class="n" d="M88 10v18h18M44 42h48M44 54h48M44 66h30"/><circle cx="88" cy="70" r="13"/><path class="n" d="M82 70l4 4 8-9"/>'
+];
+var EX=[
+`<h3>Cadena de distribución</h3><div class="flow"><span>Fabricante</span><i>→</i><span>Mayorista</span><i>→</i><span>Minorista</span><i>→</i><span>Consumidor</span></div><div class="cols"><div><h3>Ventajas</h3><ul><li>Menor riesgo que fabricar: no exige maquinaria compleja.</li><li>Inicio rápido con capital moderado.</li><li>Flexibilidad para cambiar de productos.</li></ul></div><div><h3>Desventajas</h3><ul><li>Dependencia de los proveedores.</li><li>Margen reducido y mucha competencia.</li><li>Capital atado en inventario.</li></ul></div></div>`,
+`<h3>Ejemplos por tipo</h3><ul><li><b>Mayorista:</b> distribuidora de abarrotes que vende por cajas a tiendas.</li><li><b>Minorista:</b> tienda de barrio, farmacia, boutique.</li><li><b>Comisionista:</b> agente que vende autos de terceros y cobra un porcentaje.</li><li><b>Importadora:</b> compra en el exterior y paga aranceles.</li></ul><p class="mu">En Ecuador el tamaño se define por ventas anuales, número de trabajadores y activos.</p>`,
+`<div class="cols"><div><h3>Políticas de crédito</h3><ul><li>Plazos de 15, 30 o 60 días.</li><li>Descuento por pronto pago (ej. 2/10 neto 30).</li><li>Análisis del cliente antes de dar crédito.</li></ul></div><div><h3>Si la mercadería se importa</h3><ul><li>Se suman flete, seguro y aranceles al costo.</li><li>Todo costo necesario para tener la mercadería en bodega forma parte del inventario.</li></ul></div></div>`,
+`<h3>Naturaleza de las cuentas</h3><div class="sc"><table><tr><th>Grupo</th><th>Aumenta en</th><th>Disminuye en</th></tr><tr><td>Activo</td><td>Debe</td><td>Haber</td></tr><tr><td>Pasivo y patrimonio</td><td>Haber</td><td>Debe</td></tr><tr><td>Ingresos</td><td>Haber</td><td>Debe</td></tr><tr><td>Costos y gastos</td><td>Debe</td><td>Haber</td></tr></table></div><p class="mu">Regla de oro: en todo asiento, total Debe = total Haber.</p>`,
+`<h3>Ejemplo: PEPS frente a promedio</h3><p>Se compran 10 unidades a $5 y luego 10 a $6. Se venden 15.</p><div class="sc"><table><tr><th>Método</th><th>Costo de ventas</th><th>Inventario final (5 u.)</th></tr><tr><td>PEPS</td><td>10×5 + 5×6 = $80</td><td>5×6 = $30</td></tr><tr><td>Promedio ponderado</td><td>15 × 5,50 = $82,50</td><td>5 × 5,50 = $27,50</td></tr></table></div><p class="mu">Con precios al alza, PEPS da menor costo y mayor utilidad.</p>`,
+`<h3>Flujo documental de una compra-venta</h3><div class="flow"><span>Orden de compra</span><i>→</i><span>Factura</span><i>→</i><span>Guía de remisión</span><i>→</i><span>Pago</span><i>→</i><span>Retención</span></div><p class="mu">Se deben conservar los comprobantes varios años por posibles revisiones del SRI; confirma el plazo vigente.</p>`,
+`<h3>IVA del mes (ejemplo)</h3><p>IVA en ventas $240 − IVA en compras $150 = <b>$90 por pagar</b>. Si el IVA de compras fuera mayor, queda como crédito tributario.</p><h3>Retención</h3><p>Al comprar, el comprador retiene un porcentaje de renta y de IVA al proveedor y lo entrega al SRI.</p><p class="mu">No emitir comprobantes puede acarrear multas e incluso clausura del local.</p><h3>Idea clave: el SRI no es el Municipio</h3><p>El SRI administra impuestos nacionales; el Municipio atiende permisos y tributos locales. Tener RUC no significa que ya se tengan todos los permisos necesarios para abrir un establecimiento.</p><p class="mu">Consulta el RUC, régimen, calendario y obligaciones vigentes en el portal oficial del SRI.</p>`,
+`<h3>Fases de una auditoría</h3><div class="flow"><span>Planificación</span><i>→</i><span>Ejecución</span><i>→</i><span>Conclusión</span><i>→</i><span>Informe</span></div><h3>Tipos de opinión</h3><span class="tag">Limpia</span><span class="tag">Con salvedades</span><span class="tag">Adversa</span><span class="tag">Abstención</span><p class="mu">Se audita con las NIA (Normas Internacionales de Auditoría) y se deja evidencia en papeles de trabajo.</p>`,
+`<h3>Ejemplo</h3><p>Ventas $10.000, costo de ventas $6.000, inventario promedio $2.000.</p><ul><li>Margen bruto: 4.000 ÷ 10.000 = <b>40 %</b></li><li>Rotación: 6.000 ÷ 2.000 = <b>3 veces</b></li><li>Días de inventario: 365 ÷ 3 ≈ <b>122 días</b></li></ul>`,
+`<h3>Devolución en ventas</h3><p>El cliente devuelve mercadería de $200 + IVA. Se emite nota de crédito y se registra:</p><div class="sc"><table><tr><th>Cuenta</th><th>Debe</th><th>Haber</th></tr><tr><td>Devoluciones en ventas</td><td>200</td><td></td></tr><tr><td>IVA en ventas</td><td>30</td><td></td></tr><tr><td>Bancos / Cuentas por cobrar</td><td></td><td>230</td></tr></table></div><p class="mu">Con sistema permanente, también regresa el costo al inventario.</p>` ,`<h3>Relación entre instituciones</h3><p>El SRI administra impuestos nacionales y obligaciones tributarias. El Municipio gestiona permisos y tributos locales. El IESS administra la afiliación y los aportes de seguridad social de los trabajadores. La Superintendencia de Compañías controla las compañías que están bajo su ámbito.</p><p>La empresa debe revisar su RUC, emitir comprobantes válidos, conservar respaldos y presentar las declaraciones que correspondan a su régimen.</p><p class="mu">Consulta la información vigente en <a href="https://www.sri.gob.ec/" target="_blank" rel="noopener">sri.gob.ec</a>.</p>`];
+var cur=0,svg=document.getElementById("svg"),mob=document.getElementById("mob"),NS="http://www.w3.org/2000/svg";
+function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+var cx=480,cy=290,rx=350,ry=225,N=D.length,nodes=[];
+D.forEach(function(d,i){var a=(-90+i*360/N)*Math.PI/180,x=cx+rx*Math.cos(a),y=cy+ry*Math.sin(a);d.x=x;d.y=y;el("line",{x1:cx,y1:cy,x2:x,y2:y,"class":"ln"},svg)});
+el("circle",{cx:cx,cy:cy,r:78,"class":"core"},svg);
+var t1=el("text",{x:cx,y:cy-4,"text-anchor":"middle","class":"coretx"},svg);t1.textContent="Empresa";
+var t2=el("text",{x:cx,y:cy+22,"text-anchor":"middle","class":"coretx"},svg);t2.textContent="comercial";
+D.forEach(function(d,i){
+ var g=el("g",{"class":"nd",style:"--k:"+d.k,tabindex:0,role:"button"},svg);
+ el("rect",{x:d.x-92,y:d.y-24,width:184,height:48,rx:24},g);
+ var n=el("text",{x:d.x-72,y:d.y+4,"class":"num"},g);n.textContent=String(i+1).padStart(2,"0");
+ var t=el("text",{x:d.x-50,y:d.y+5},g);t.textContent=d.t;
+ g.onclick=function(){show(i)};g.onkeydown=function(e){if(e.key=="Enter"||e.key==" "){e.preventDefault();show(i)}};
+ nodes.push(g);
+ var b=document.createElement("button");b.style.setProperty("--k",d.k);b.textContent=(i+1)+". "+d.t;b.onclick=function(){show(i)};mob.appendChild(b);
+});
+function show(i,scroll){
+ cur=i;var d=D[i],p=document.getElementById("panel");
+ p.style.setProperty("--k",d.k);
+ p.innerHTML='<div class="tt"><span class="bn">'+String(i+1).padStart(2,"0")+'</span><h2>'+d.t+'</h2><svg class="ill" viewBox="0 0 120 90" aria-hidden="true"><g filter="url(#wob)">'+ILL[i]+'</g></svg></div>'+d.h+'<div class="ex">'+EX[i]+'</div><div class="pn"><button onclick="show('+((i+N-1)%N)+',1)">← '+D[(i+N-1)%N].t+'</button><button onclick="show('+((i+1)%N)+',1)">'+D[(i+1)%N].t+' →</button></div>';
+ nodes.forEach(function(g,j){g.classList.toggle("on",j==i)});
+ Array.prototype.forEach.call(mob.children,function(b,j){b.classList.toggle("on",j==i)});
+ if(scroll)p.scrollIntoView({behavior:"smooth",block:"start"});
+}
+show(0);
+</script>
+</body>
+</html>,`<h3>Relación entre instituciones</h3><p>El SRI administra impuestos nacionales y obligaciones tributarias. El Municipio gestiona permisos y tributos locales. El IESS administra la afiliación y los aportes de seguridad social de los trabajadores. La Superintendencia de Compañías controla las compañías que están bajo su ámbito.</p><p>La empresa debe revisar su RUC, emitir comprobantes válidos, conservar respaldos y presentar las declaraciones que correspondan a su régimen.</p><p class="mu">Consulta la información vigente en <a href="https://www.sri.gob.ec/" target="_blank" rel="noopener">sri.gob.ec</a>.</p>`
+
